@@ -1,0 +1,32 @@
+# 配置文件
+app:
+  name: "需求偏离比对系统"
+  version: "1.0.0"
+  host: "0.0.0.0"
+  port: 8000
+
+# Qwen API 配置
+qwen:
+  api_key: "${QWEN_API_KEY}"
+  base_url: "https://dashscope.aliyuncs.com/api/v1"
+  embedding_model: "text-embedding-v3"
+  chat_model: "qwen-plus"
+
+# 向量匹配配置
+matching:
+  default_threshold: 0.8
+  strict_threshold: 0.9
+  chunk_size: 3000
+  max_text_length: 8000
+
+# 文件配置
+upload:
+  max_size: 10MB
+  allowed_types:
+    - docx
+    - pdf
+  storage_path: "./uploads"
+
+# 导出配置
+export:
+  output_path: "./exports"
